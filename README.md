@@ -264,3 +264,7 @@ Pull requests are welcome. Before opening one:
 ## License
 
 Apache-2.0
+
+## Security
+
+[Report vulnerabilities through the security policy.](SECURITY.md)
